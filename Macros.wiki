@@ -4,10 +4,10 @@ the Preferences dialog.  You can either change this file in a text editor, or in
 =To write a macro=
 Simply type, on a new line:
 
-{{{[Macro Name], [Mnemonic character], [Shortcut key], [Shortcut Mask], [Macro Text]}}}
+[Macro Name], [Mnemonic character], [Shortcut key], [Shortcut Mask], [Macro Text]
 
 ==Macro Name==
-Is *required* and is the name this macro will have in the Edit->Format menu.
+Is '''required''' and is the name this macro will have in the Edit->Format menu.
 
 ==A Mnemonic==
 Is also *required* and is best described as the most significant character in the Macro Name.  It is used to activate the macro when navigating the menus with the keyboard.
